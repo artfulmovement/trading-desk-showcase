@@ -36,6 +36,10 @@ flowchart LR
 
 ## Screens
 
+Pool home: positions across two chains, working orders, and the trade bar under its cap:
+
+![Pool home with positions, orders and the trade bar](assets/newdesk-pool-home.jpg)
+
 Sends and bridges: what is in flight, stuck, held, disputed or owed a claim:
 
 ![Sends and bridges board](assets/newdesk-sends-bridges.jpg)
