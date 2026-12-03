@@ -2,10 +2,10 @@
 
 An on-chain trading desk for microcap tokens: data, scoring, alerts and execution under hard limits.
 
-![Playbook tab with a rule and its evidence card](assets/playbook-rule-evidence-card.jpg)
+![Watchlist: 25 coins sorted by verdict, with a rugged coin and why](assets/newdesk-watchlist.jpg)
 
 The source code is private. This repo shows what it does and how it works.
-No addresses, balances or positions appear here.
+Every screen here runs on invented data.
 
 ## The problem
 
@@ -36,9 +36,9 @@ flowchart LR
 
 ## Screens
 
-Research notes and the testable claims they produce:
+Sends and bridges: what is in flight, stuck, held, disputed or owed a claim:
 
-![Research notes and claims](assets/research-notes-and-claims.jpg)
+![Sends and bridges board](assets/newdesk-sends-bridges.jpg)
 
 ## Stack
 
