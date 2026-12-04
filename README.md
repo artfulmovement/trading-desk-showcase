@@ -2,10 +2,10 @@
 
 An on-chain trading desk for microcap tokens: data, scoring, alerts and execution under hard limits.
 
-![Watchlist: 25 coins sorted by verdict, with a rugged coin and why](assets/newdesk-watchlist.jpg)
+![Buy confirm: a $20 buy with its price ceiling, impact clip and cap, over the coin's operator record](assets/newdesk-buy.jpg)
 
 The source code is private. This repo shows what it does and how it works.
-Every screen here runs on invented data.
+Every screen here runs on invented data. The confirm box above is drawn over a lightened backdrop so the record shows through; the app itself draws it over a solid one.
 
 ## The problem
 
@@ -35,6 +35,10 @@ flowchart LR
 ```
 
 ## Screens
+
+Watchlist: 25 coins sorted by verdict, with a rugged coin and why:
+
+![Watchlist sorted by verdict](assets/newdesk-watchlist.jpg)
 
 Pool home: positions across two chains, working orders, and the trade bar under its cap:
 
